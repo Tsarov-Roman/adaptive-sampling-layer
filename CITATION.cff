@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Якщо ви використовуєте цей код, посилайтеся на нього так. / If you use this code, please cite it as below."
+title: "Adaptive selection of full computation points for a solution database of elasticity problems for a layer with a hole: code and data"
+type: software
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - family-names: Tsarov
+    given-names: Roman
+    orcid: "https://orcid.org/0000-0001-9897-9672"
+    affiliation: "State University of Intelligent Technologies and Telecommunications"
+  - family-names: Severyn
+    given-names: Mykola
+    orcid: "https://orcid.org/0000-0002-2706-5205"
+    affiliation: "State University of Intelligent Technologies and Telecommunications"
+keywords:
+  - adaptive sampling
+  - solution database
+  - a posteriori error estimate
+  - spline interpolation
+  - boundary integral equation method
+  - configuration selection
